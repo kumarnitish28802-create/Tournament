@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1560" role="img" aria-label="Booyah Esports app — tournament lobby">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="hac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e7ff"/>
+      <stop offset=".55" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <radialGradient id="hglow1" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#00e7ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00e7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hglow2" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="1560" fill="url(#hbg)"/>
+  <ellipse cx="600" cy="180" rx="500" ry="380" fill="url(#hglow1)"/>
+  <ellipse cx="120" cy="1400" rx="500" ry="420" fill="url(#hglow2)"/>
+
+  <!-- Status bar -->
+  <g fill="#97a4c9" font-family="Arial, sans-serif">
+    <rect x="52" y="46" width="120" height="26" rx="13" fill="rgba(255,255,255,.06)"/>
+    <text x="112" y="65" font-size="17" text-anchor="middle" fill="#97a4c9">9:41</text>
+    <rect x="600" y="52" width="24" height="14" rx="3" fill="rgba(255,255,255,.25)"/>
+    <rect x="628" y="50" width="16" height="16" rx="4" fill="rgba(255,255,255,.25)"/>
+    <rect x="648" y="49" width="30" height="17" rx="5" fill="rgba(255,255,255,.3)"/>
+  </g>
+
+  <!-- Header row -->
+  <g font-family="Arial, sans-serif">
+    <circle cx="88" cy="170" r="40" fill="rgba(255,255,255,.06)"/>
+    <path d="M88 152 108 163v20L88 194 68 183v-20Z" fill="none" stroke="url(#hac)" stroke-width="3.4"/>
+    <path d="M88 160 100 166v10L88 182l-12-6v-10Z" fill="url(#hac)" opacity=".85"/>
+    <text x="148" y="164" font-size="34" font-weight="bold" fill="#e9eefc" letter-spacing="2">BOOYAH</text>
+    <text x="148" y="196" font-size="17" fill="#00e7ff" letter-spacing="8">ESPORTS</text>
+    <circle cx="636" cy="172" r="26" fill="rgba(255,255,255,.07)"/>
+    <circle cx="636" cy="164" r="9" fill="rgba(255,255,255,.35)"/>
+    <path d="M620 188c3-10 10-15 16-15s13 5 16 15" fill="rgba(255,255,255,.35)"/>
+  </g>
+
+  <!-- Search -->
+  <rect x="52" y="248" width="616" height="64" rx="18" fill="rgba(255,255,255,.05)"/>
+  <circle cx="94" cy="280" r="13" fill="none" stroke="#97a4c9" stroke-width="3"/>
+  <line x1="104" y1="290" x2="114" y2="300" stroke="#97a4c9" stroke-width="3" stroke-linecap="round"/>
+  <text x="132" y="288" font-family="Arial, sans-serif" font-size="21" fill="#64719c">Search tournaments…</text>
+
+  <!-- Featured card -->
+  <g>
+    <rect x="52" y="348" width="616" height="300" rx="26" fill="rgba(16,24,46,.7)"/>
+    <rect x="52" y="348" width="616" height="300" rx="26" fill="none" stroke="rgba(104,128,200,.25)" stroke-width="2"/>
+    <rect x="52" y="348" width="616" height="104" rx="26" fill="url(#hac)" opacity=".24"/>
+    <text x="88" y="404" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffc861" letter-spacing="3">SQUAD WARS — FINALE</text>
+    <rect x="560" y="380" width="80" height="34" rx="17" fill="rgba(47,230,167,.16)"/>
+    <text x="600" y="404" font-family="Arial, sans-serif" font-size="16" fill="#2fe6a7" text-anchor="middle">LIVE</text>
+    <g font-family="Arial, sans-serif" fill="#97a4c9" font-size="19">
+      <text x="88" y="500">Prize Pool</text><text x="88" y="536" font-size="30" fill="#ffe08a" font-weight="bold">₹10,000</text>
+      <text x="340" y="500">Mode</text><text x="340" y="536" font-size="30" fill="#e9eefc" font-weight="bold">Squad · 4v4</text>
+    </g>
+    <rect x="88" y="572" width="544" height="12" rx="6" fill="rgba(255,255,255,.08)"/>
+    <rect x="88" y="572" width="380" height="12" rx="6" fill="url(#hac)"/>
+    <text x="88" y="618" font-family="Arial, sans-serif" font-size="17" fill="#64719c">76 / 100 slots filled</text>
+    <rect x="510" y="590" width="130" height="48" rx="14" fill="url(#hac)"/>
+    <text x="575" y="622" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#051018" text-anchor="middle">JOIN</text>
+  </g>
+
+  <!-- List cards -->
+  <g font-family="Arial, sans-serif">
+    <rect x="52" y="680" width="616" height="170" rx="24" fill="rgba(16,24,46,.6)"/>
+    <rect x="52" y="680" width="616" height="170" rx="24" fill="none" stroke="rgba(104,128,200,.2)" stroke-width="2"/>
+    <rect x="84" y="712" width="84" height="84" rx="20" fill="rgba(255,138,61,.16)"/>
+    <path d="M126 728c-14 18-6 28 2 40 8-12 16-22 2-40Z" fill="#ff8a3d"/>
+    <text x="196" y="742" font-size="22" fill="#e9eefc" font-weight="bold">FF Solo Rush</text>
+    <text x="196" y="776" font-size="17" fill="#97a4c9">Free Fire Max · Solo · Erangel</text>
+    <text x="196" y="820" font-size="19" fill="#ffe08a" font-weight="bold">₹2,500</text>
+    <text x="420" y="820" font-size="17" fill="#97a4c9">Today · 8:00 PM</text>
+
+    <rect x="52" y="874" width="616" height="170" rx="24" fill="rgba(16,24,46,.6)"/>
+    <rect x="52" y="874" width="616" height="170" rx="24" fill="none" stroke="rgba(104,128,200,.2)" stroke-width="2"/>
+    <rect x="84" y="906" width="84" height="84" rx="20" fill="rgba(247,183,51,.16)"/>
+    <path d="M126 920c-14 18-6 28 2 40 8-12 16-22 2-40Z" fill="#f7b733"/>
+    <text x="196" y="936" font-size="22" fill="#e9eefc" font-weight="bold">BGMI Duo Clash</text>
+    <text x="196" y="970" font-size="17" fill="#97a4c9">BGMI · Duo · Livik</text>
+    <text x="196" y="1014" font-size="19" fill="#ffe08a" font-weight="bold">₹4,000</text>
+    <text x="420" y="1014" font-size="17" fill="#97a4c9">Tomorrow · 9:00 PM</text>
+
+    <rect x="52" y="1068" width="616" height="170" rx="24" fill="rgba(16,24,46,.6)"/>
+    <rect x="52" y="1068" width="616" height="170" rx="24" fill="none" stroke="rgba(104,128,200,.2)" stroke-width="2"/>
+    <rect x="84" y="1100" width="84" height="84" rx="20" fill="rgba(52,211,153,.14)"/>
+    <path d="M126 1114c-14 18-6 28 2 40 8-12 16-22 2-40Z" fill="#34d399"/>
+    <text x="196" y="1130" font-size="22" fill="#e9eefc" font-weight="bold">CODM 5v5 Cup</text>
+    <text x="196" y="1164" font-size="17" fill="#97a4c9">COD Mobile · Team vs Team</text>
+    <text x="196" y="1208" font-size="19" fill="#ffe08a" font-weight="bold">₹6,000</text>
+    <text x="420" y="1208" font-size="17" fill="#97a4c9">Sat · 7:30 PM</text>
+  </g>
+
+  <!-- Bottom nav -->
+  <g>
+    <rect x="40" y="1440" width="640" height="86" rx="26" fill="rgba(10,15,30,.95)"/>
+    <rect x="40" y="1440" width="640" height="86" rx="26" fill="none" stroke="rgba(104,128,200,.2)" stroke-width="2"/>
+    <g font-family="Arial, sans-serif" font-size="13" text-anchor="middle">
+      <circle cx="120" cy="1472" r="4" fill="#00e7ff"/>
+      <path d="M112 1490v-14l8-8 8 8v14" fill="none" stroke="#00e7ff" stroke-width="3" stroke-linejoin="round"/>
+      <text x="120" y="1514" fill="#00e7ff">Home</text>
+      <path d="M282 1468h-12v-8l16-8 16 8v8h-12m-8 8v14h16v-14" fill="none" stroke="#64719c" stroke-width="3" stroke-linejoin="round"/>
+      <text x="286" y="1514" fill="#64719c">Matches</text>
+      <circle cx="360" cy="1482" r="26" fill="url(#hac)"/>
+      <text x="360" y="1489" font-size="22" fill="#051018" font-weight="bold">+</text>
+      <path d="M486 1468l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2Z" fill="none" stroke="#64719c" stroke-width="3" stroke-linejoin="round"/>
+      <text x="488" y="1514" fill="#64719c">Ranks</text>
+      <circle cx="608" cy="1476" r="9" fill="rgba(255,255,255,.3)"/>
+      <path d="M594 1498c2-8 8-12 14-12s12 4 14 12" fill="rgba(255,255,255,.3)"/>
+      <text x="608" y="1514" fill="#64719c">Profile</text>
+    </g>
+  </g>
+</svg>
