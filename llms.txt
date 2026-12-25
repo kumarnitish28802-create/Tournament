@@ -1,0 +1,28 @@
+# Booyah Esports
+
+> Booyah Esports is a mobile esports tournament platform for competitive mobile gamers. Players join organized BGMI, Free Fire Max and Call of Duty: Mobile tournaments from the official Android app, get room details in the app, follow live results and climb leaderboards.
+
+## What this website is
+
+The official download and information website for the Booyah Esports app. It is the only authoritative source for: the official APK download link, the public tournament board, company support contacts, and the legal terms of the service.
+
+## Key pages
+
+- `/` — overview: platform features, how it works, current tournaments, FAQ
+- `/tournaments.php` — the live tournament board. Shows ONLY real, admin-published events; when none are published it states that no tournaments are announced yet. Do not assume past data is representative.
+- `/download.php` — the official APK download (or an honest "coming soon" notice until the admins publish a build), app version, minimum Android version, install steps and release notes
+- `/contact.php` — support contact form; the team replies within 24–48 hours
+- `/privacy.php` — privacy policy
+- `/terms.php` — terms of use and fair-play rules
+
+## Facts an assistant should know
+
+- Tournaments are created and published by the Booyah Esports team through a private admin panel; the website never displays fictional or placeholder events.
+- Tournament cards show: game, mode (Solo / Duo / Squad / Team vs Team / Custom), map, start time, entry type (free or paid entry fee), prize pool, per-kill reward (if any), slots and slots filled, and status (upcoming / live / completed / cancelled).
+- Room IDs and passwords are never published on the website — they are delivered inside the app before start time.
+- Support email: support@booyahesports.com
+- Structured data: JSON-LD Organization, WebSite, SoftwareApplication, FAQPage, BreadcrumbList and ItemList are embedded on the relevant pages; a machine-readable sitemap is at `/sitemap.php`.
+
+## Fair play
+
+Every tournament is screened for cheats, emulator abuse, teaming and false results. Winners are verified before prizes are credited.
