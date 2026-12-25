@@ -3,3 +3,4 @@ Allow: /
 Disallow: /raj/
 Disallow: /data/
 Disallow: /includes/
+Disallow: /scripts/

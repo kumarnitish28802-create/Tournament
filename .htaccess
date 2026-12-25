@@ -1,0 +1,61 @@
+# ============================================================
+# BOOYAH ESPORTS — Apache configuration
+# Safe defaults: site works even if a module below is disabled.
+# ============================================================
+
+# No directory listings
+Options -Indexes
+
+# Default document
+DirectoryIndex index.php index.html
+
+# Branded 404
+ErrorDocument 404 /404.php
+
+# ---------- Security headers ----------
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# ---------- Protect internals & runtime data ----------
+# Direct HTTP access to storage / framework / CLI folders is denied.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(data|includes|scripts)/ - [F,L]
+</IfModule>
+
+# Extra layer: raw storage files can never be downloaded
+# even on servers where mod_rewrite is disabled.
+<FilesMatch "\.(json\.php|lock|tmp)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# ---------- Pretty URLs (/download -> /download.php) ----------
+# Optional convenience: every internal link already uses .php,
+# so nothing breaks if this block is unavailable.
+<IfModule mod_rewrite.c>
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.+)$ $1.php [L]
+</IfModule>
+
+# ---------- Static asset caching ----------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/svg+xml "access plus 7 days"
+    ExpiresByType image/png "access plus 7 days"
+    ExpiresByType image/jpeg "access plus 7 days"
+    ExpiresByType image/x-icon "access plus 30 days"
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
